@@ -101,6 +101,7 @@ img,video{display:block;max-width:100%}
 .fit .vbox video{position:absolute;left:50%;top:3.85%;width:auto;height:83.9%;aspect-ratio:776/1080;max-width:none;transform:translateX(-50%);object-fit:contain}
 @media (max-width:900px){.chan{grid-template-columns:1fr;align-content:start}}
 @media (max-width:560px){.fit img,.fit video{height:auto}.fit{flex-wrap:wrap}.fit>*{flex:0 0 calc(50% - 7px)}.fit>.wide{flex:0 0 100%}.fit>.vbox{aspect-ratio:.9558}}
+.fit img.post{height:auto;aspect-ratio:var(--a)}   /* single posts keep their side whitespace trimmed on phones too */
 
 /* cut-outs: each wrapper is the object's visible box (transparent padding cropped), so equal height = equal visible height, shared bottom edge */
 .fit .cut{position:relative;overflow:hidden}
@@ -196,9 +197,11 @@ svg.ne{width:.62em;height:.62em;vertical-align:.02em;fill:none;stroke:currentCol
     <h3 id="c-social">Social</h3>
     <div class="chan-body">
       <div class="fit">
-        <img class="wide" style="--a:.9558" src="mfa/social-1.jpg" width="994" height="1040" alt="Two Instagram posts" loading="lazy">
-        <img class="wide" style="--a:.9558" src="mfa/social-2.jpg" width="994" height="1040" alt="Two more Instagram posts" loading="lazy">
-        <div class="wide vbox" style="--a:.59"><video src="mfa/reel.mp4" width="776" height="1080" autoplay muted loop playsinline preload="metadata" aria-label="Story on a phone"></video></div>
+        <img class="post" style="--a:.4692" src="mfa/post-1.jpg" width="580" height="1040" alt="An Instagram post" loading="lazy">
+        <img class="post" style="--a:.4692" src="mfa/post-2.jpg" width="580" height="1040" alt="An Instagram post" loading="lazy">
+        <img class="post" style="--a:.4692" src="mfa/post-3.jpg" width="580" height="1040" alt="An Instagram post" loading="lazy">
+        <img class="post" style="--a:.4692" src="mfa/post-4.jpg" width="580" height="1040" alt="An Instagram post" loading="lazy">
+        <div class="wide vbox" style="--a:.4871"><video src="mfa/reel.mp4" width="776" height="1080" autoplay muted loop playsinline preload="metadata" aria-label="Story on a phone"></video></div>
       </div>
     </div>
   </section>

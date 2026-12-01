@@ -120,6 +120,7 @@ img,video{display:block;max-width:100%}
 /* OOH: eight portraits, each opens large */
 .ooh{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .ooh button{display:block;padding:0;border:0;background:var(--ph);cursor:zoom-in;aspect-ratio:2/3}
+.fit.social button{display:block;padding:0;border:0;background:none;cursor:zoom-in}
 .ooh img{width:100%;height:100%;object-fit:cover}
 @media (max-width:560px){.ooh{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;margin:0;overflow:hidden}
@@ -257,9 +258,9 @@ svg.ne{width:.62em;height:.62em;vertical-align:.02em;fill:none;stroke:currentCol
     <div class="chan-body">
       <div class="shot" style="--a:1.9343">
         <div class="fit social">
-          <img style="--a:.5417" src="ip/social-ig.jpg" width="760" height="1403" alt="An Instagram post of a Champion Pizza box: I ordered a pizza tonight and was faced with this… the pizza place won’t be the only thing getting my money tonight." loading="lazy">
-          <img style="--a:.5367" src="ip/social-x1.jpg" width="760" height="1416" alt="A post on X: I was on my way to work and started bawling… this is the third one I’ve seen this week." loading="lazy">
-          <img style="--a:.8559" src="ip/social-x2.jpg" width="760" height="888" alt="A post on X: I’ve been seeing these stories about people who have been wrongfully convicted all over the place… it’s so sad." loading="lazy">
+          <button type="button" data-lb style="--a:.5417" aria-label="Open large: Instagram post"><img src="ip/social-ig.jpg" width="760" height="1403" alt="An Instagram post of a Champion Pizza box: I ordered a pizza tonight and was faced with this… the pizza place won’t be the only thing getting my money tonight." loading="lazy"></button>
+          <button type="button" data-lb style="--a:.5367" aria-label="Open large: post on X"><img src="ip/social-x1.jpg" width="760" height="1416" alt="A post on X: I was on my way to work and started bawling… this is the third one I’ve seen this week." loading="lazy"></button>
+          <button type="button" data-lb style="--a:.8559" aria-label="Open large: another post on X"><img src="ip/social-x2.jpg" width="760" height="888" alt="A post on X: I’ve been seeing these stories about people who have been wrongfully convicted all over the place… it’s so sad." loading="lazy"></button>
         </div>
       </div>
     </div>
@@ -305,7 +306,7 @@ svg.ne{width:.62em;height:.62em;vertical-align:.02em;fill:none;stroke:currentCol
   /* arriving from the notebook: always start at the top of the project */
   if('scrollRestoration' in history)history.scrollRestoration='manual';
   if(!location.hash)addEventListener('load',()=>scrollTo(0,0));
-  /* OOH: open an image large, close on click, Esc or the x */
+  /* OOH and UGC: open an image large, close on click, Esc or the x */
   const lb=document.getElementById('lb'),lbImg=lb.querySelector('img');
   document.querySelectorAll('[data-lb]').forEach(b=>b.addEventListener('click',()=>{
     const i=b.querySelector('img');lbImg.src=i.src;lbImg.alt=i.alt;lb.showModal();
