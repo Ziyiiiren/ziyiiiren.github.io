@@ -14,6 +14,110 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Gaegu:wght@400;700&family=Kalam:wght@400;700&family=Klee+One:wght@400;600&family=Anton&family=Instrument+Serif&family=Archivo+Black&family=Courier+Prime:wght@400;700&family=Bodoni+Moda:opsz,wght@6..96,500;6..96,800;6..96,900&family=Bricolage+Grotesque:opsz,wght@12..96,700&display=swap">
 <style>
+/* Archivo Black subset for the first-screen name. Original font license follows.
+Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+@font-face{
+  font-family:"Archivo Black Name";
+  src:url("data:font/ttf;base64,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") format("truetype");
+  font-style:normal;
+  font-weight:400;
+  font-display:block;
+}
+body[data-font="wide"] .hero-name{--name-font:"Archivo Black Name","Archivo Black",sans-serif}
+
 /* Scroll-driven notebook on the homepage. */
 :root{
   --bg:#FFFFFF; --fg:#151614; --fg-2:#5D605A; --fg-3:#9A9D95; --rule:#DADCD5; --chip:#F0F1EC;
@@ -378,8 +482,46 @@ svg.ne{width:.62em;height:.62em;vertical-align:.02em;fill:none;stroke:currentCol
 .tn>.j-foot{position:absolute;left:0;right:0;top:calc(100% + 36px);margin:0;padding:0;border-top:0;max-width:none;gap:16px;opacity:clamp(0,calc((var(--o) - .75) * 4),1);pointer-events:none}
 .journal.hi-on .tn>.j-foot{pointer-events:auto}}
 
+
+/* Browsers with a scroll timeline can move the painted notebook as one layer.
+   The opening runs from 6% to 111% of the viewport height, as in jScroll. */
+.scroll-opening :where(.tn,.tn-front,.tn-veil,.loose-cord,.hero-name,.hero-role,.tn>.j-foot){
+  animation:journal-fade linear both;
+  animation-timeline:scroll(root);
+  animation-range:6dvh 111dvh;
+}
+.scroll-opening .tn{translate:none;scale:none;animation-name:journal-open}
+.scroll-opening .tn-front{animation-name:journal-cover}
+.scroll-opening .tn-veil{animation-range:61.65dvh 87.9dvh}
+.scroll-opening .loose-cord{animation-direction:reverse;animation-range:69dvh 104dvh}
+.scroll-opening .hero-name{animation-name:journal-title}
+.scroll-opening .hero-role{animation-range:6dvh 41dvh}
+.scroll-opening .hero-hint{animation:hint-bob 1.4s ease-in-out 1.2s 2,journal-fade linear both;
+  animation-timeline:auto,scroll(root);animation-range:normal,6dvh 32.25dvh}
+@keyframes journal-open{
+  from{transform:translateY(0) scale(.7) translateX(-25%)}
+  to{transform:translateY(var(--open-lift,0px)) scale(1) translateX(0)}
+}
+@keyframes journal-cover{
+  from{transform:rotateY(0);opacity:1}
+  85.7143%{opacity:1}
+  to{transform:rotateY(-180deg);opacity:0}
+}
+@keyframes journal-fade{from{opacity:1}to{opacity:0}}
+@keyframes journal-title{
+  from{transform:scale(1);opacity:1}
+  41.6667%{opacity:0}
+  to{transform:scale(1.06);opacity:0}
+}
+@media (max-width:760px){
+  /* Flex centering moved the book up by half its bottom margin. */
+  .scroll-opening .tn{margin-bottom:0;--open-lift:calc((var(--hiH,0px) + 47px) * -.5)}
+  .scroll-opening .tn>.j-foot{animation-direction:reverse;animation-range:84.75dvh 111dvh}
+}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation:none!important}}
 </style>
+<body data-font="wide">
 
 <!-- ===================== A · Journal ===================== -->
 <section class="mock journal" data-mock="journal" aria-label="Concept A, journal">
@@ -738,10 +880,25 @@ svg.ne{width:.62em;height:.62em;vertical-align:.02em;fill:none;stroke:currentCol
 
   /* scroll story: the cover opens, then the desk fills up */
   const jMock=$('.journal');
-  function jScroll(){const vh=innerHeight,y=scrollY;
-    const o=Math.min(1,Math.max(0,(y-vh*.06)/(vh*1.05))),t=Math.min(1,Math.max(0,(y-vh*1.05)/(vh*.4)));
-    jMock.style.setProperty('--o',o.toFixed(4));jMock.style.setProperty('--t',t.toFixed(4));jMock.classList.toggle('hi-on',o>.92);}
-  addEventListener('scroll',()=>requestAnimationFrame(jScroll),{passive:true});addEventListener('resize',jScroll);
+  const scrollTimeline=CSS.supports('animation-timeline:scroll(root)') && CSS.supports('animation-range:1dvh 2dvh');
+  const motion=matchMedia('(prefers-reduced-motion:no-preference)');
+  let nativeOpening=false;
+  function jScroll(){
+    const vh=innerHeight,y=scrollY;
+    const o=Math.min(1,Math.max(0,(y-vh*.06)/(vh*1.05)));
+    const t=Math.min(1,Math.max(0,(y-vh*1.05)/(vh*.4))).toFixed(4);
+    if(!nativeOpening)jMock.style.setProperty('--o',o.toFixed(4));
+    if(jMock.style.getPropertyValue('--t')!==t)jMock.style.setProperty('--t',t);
+    jMock.classList.toggle('hi-on',o>.92);
+  }
+  function setOpeningMode(){
+    nativeOpening=scrollTimeline && motion.matches;
+    jMock.classList.toggle('scroll-opening',nativeOpening);
+    if(nativeOpening)jMock.style.removeProperty('--o');
+    jScroll();
+  }
+  motion.addEventListener('change',setOpeningMode);setOpeningMode();
+  addEventListener('scroll',jScroll,{passive:true});addEventListener('resize',jScroll);
   /* phone: Say hi sits under the notebook inside the sticky stage; on wider screens it stays the page footer */
   const foot=$('.j-foot'),footHome=foot.parentNode,footNext=foot.nextSibling,tnEl=$('.tn'),narrow=matchMedia('(max-width:760px)');
   function placeFoot(){if(narrow.matches){if(foot.parentNode!==tnEl)tnEl.appendChild(foot);jMock.style.setProperty('--hiH',foot.offsetHeight+'px');}else if(foot.parentNode===tnEl){footHome.insertBefore(foot,footNext);jMock.style.removeProperty('--hiH');}}
@@ -754,7 +911,6 @@ svg.ne{width:.62em;height:.62em;vertical-align:.02em;fill:none;stroke:currentCol
     b.classList.add('done');clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('done'),1600);}));
 
   /* ---------- routing ---------- */
-  document.body.setAttribute('data-font','wide');
   function show(){const toWork=location.hash==='#work';window.scrollTo(0,toWork?Math.ceil(innerHeight*1.5):0);jScroll();}
   addEventListener('hashchange',show);show();
 })();
