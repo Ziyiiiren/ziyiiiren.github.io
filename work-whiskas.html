@@ -15,7 +15,7 @@
   --red:#E3402B;
   --p:#8A1F7B;            /* Whiskas: the deck's magenta purple */
   --p-soft:#F1DCEC;
-  --next:#5460FB; --next-2:#3B45C9; --next-fg:#FFFFFF; --next-accent:#FFFFFF;
+  --next:#022440; --next-2:#0B3260; --next-fg:#FFFFFF; --next-accent:#D80106;
   --display:"Archivo Black","Arial Black",sans-serif;   /* project names, channel names */
   --hook:"Gaegu","Klee One","Kaiti SC",cursive;           /* one-line hooks and key messages */
   --font:"Newsreader","Songti SC","Noto Serif SC",Georgia,serif;   /* a bookish serif for reading */
@@ -184,6 +184,7 @@ svg.ne{width:.62em;height:.62em;vertical-align:.02em;fill:none;stroke:currentCol
 .fit.stories{gap:0}
 @media (max-width:560px){.fit.stories{flex-wrap:wrap;gap:0}}
 @media (max-width:560px){.posters.six{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-height:500px) and (orientation:landscape){.kv{justify-self:center}.kv img,.kv.tall img{width:auto;max-width:100%;max-height:calc(100svh - 32px);object-fit:contain}.shot{max-width:calc((100svh - 24px) * var(--a))}}
 </style>
 
 <header class="wrap nav">
@@ -260,14 +261,14 @@ svg.ne{width:.62em;height:.62em;vertical-align:.02em;fill:none;stroke:currentCol
 
   <!-- 4 · next project -->
   <section class="wrap screen next" aria-label="Next project">
-    <a class="next-card" href="work-innocence.html">
+    <a class="next-card" href="work-controlai.html">
       <span class="tape" aria-hidden="true"></span>
       <div>
-        <h2>Bring Them Home</h2>
-        <p class="hook">Their place is still here. They should be, too.</p>
+        <h2>The Unelected Candidate</h2>
+        <p class="hook">A fictional candidate. A real risk.</p>
         <span class="arrow" aria-hidden="true">→</span>
       </div>
-      <div class="ph"><img src="ip/thumb-ip2.jpg" width="900" height="600" alt="Bring Them Home: Meet James on a subway seat"></div>
+      <div class="ph"><img src="cai/thumb-cai.jpg" width="900" height="600" alt="A 3D billboard in Washington, D.C. The people in charge may no longer be in control."></div>
     </a>
     <a class="back" href="work.html">← All work</a>
   </section>
